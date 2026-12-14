@@ -1,0 +1,16 @@
+{
+  "name": "codetype-speed-test",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Typing speed test for developers using real code snippets in TypeScript, C#, SQL and Python.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "vite": "^6.0.0"
+  }
+}

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="CodeType: a typing speed test for developers using real TypeScript, C#, SQL and Python code." />
+    <title>CodeType · Typing Test for Developers</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23191724'/><text x='16' y='22' font-size='15' font-family='monospace' font-weight='700' text-anchor='middle' fill='%23f6c177'>&gt;_</text></svg>" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <header class="top">
+        <h1><span class="prompt">&gt;_</span> CodeType</h1>
+        <p class="tag">How fast can you type real code? Brackets, semicolons and all.</p>
+      </header>
+
+      <div class="bar">
+        <div class="langs" id="langs" role="tablist" aria-label="Language"></div>
+        <button id="next" class="ghost" title="New snippet (Esc)">New snippet <kbd>Esc</kbd></button>
+      </div>
+
+      <div class="live">
+        <div><span id="wpm">0</span><small>wpm</small></div>
+        <div><span id="acc">100</span><small>% accuracy</small></div>
+        <div><span id="time">0.0</span><small>seconds</small></div>
+        <div><span id="best">-</span><small>best wpm</small></div>
+      </div>
+
+      <div class="editor" id="editor" tabindex="0" aria-label="Typing area. Start typing the code shown.">
+        <div class="file" id="file"></div>
+        <pre id="code" class="code"></pre>
+        <div class="hint" id="hint">Click here or just start typing. Indentation is filled in for you after Enter.</div>
+      </div>
+      <textarea id="input" class="sink" autocapitalize="off" autocomplete="off" autocorrect="off" spellcheck="false" aria-hidden="true"></textarea>
+
+      <section id="result" class="result" hidden></section>
+
+      <section class="history">
+        <h2>Recent runs</h2>
+        <table>
+          <thead><tr><th>Language</th><th>Snippet</th><th>WPM</th><th>Accuracy</th><th>Time</th></tr></thead>
+          <tbody id="runs"></tbody>
+        </table>
+      </section>
+    </div>
+    <footer class="foot">Built by <a href="https://irtaza-portfolio.vercel.app" target="_blank" rel="noopener">Irtaza Nadeem</a> · TypeScript + Vite</footer>
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>

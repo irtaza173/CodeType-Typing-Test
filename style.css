@@ -60,7 +60,7 @@ kbd { font: 0.72rem var(--mono); border: 1px solid currentColor; border-radius: 
 .editor:focus-within, .editor:focus { border-color: var(--accent); }
 .editor.done { opacity: 0.55; }
 .file { font: 0.8rem var(--mono); color: var(--muted); padding: 0.6rem 1.25rem; border-bottom: 1px solid var(--line); position: sticky; top: 0; background: var(--panel); }
-.code { margin: 0; padding: 1rem 1.25rem 0; font: 17px/1.75 var(--mono); white-space: pre-wrap; word-break: break-word; color: var(--pending); }
+.code { margin: 0; padding: 1rem 1.25rem 0; font: 17px/1.75 var(--mono); font-variant-ligatures: none; font-feature-settings: "liga" 0, "calt" 0; white-space: pre-wrap; word-break: break-word; color: var(--pending); }
 .code span { border-radius: 2px; }
 .code .ok { color: var(--ok); }
 .code .bad { color: var(--bg); background: var(--bad); }
